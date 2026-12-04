@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-03",
-  "generated": "2026-12-03 09:48",
+  "date": "2026-12-04",
+  "generated": "2026-12-04 09:51",
   "top50_count": 50,
-  "top50_avg_velocity": 668.5,
-  "top50_total_stars": 5991303,
+  "top50_avg_velocity": 661.9,
+  "top50_total_stars": 6008935,
   "hw10_count": 20,
   "altium_entries": 36,
   "motor_entries": 20,
@@ -12,27 +12,27 @@
     {
       "rank": 1,
       "name": "deepseek-ai/deepseek-harness",
-      "velocity": 2591.0
+      "velocity": 2571.8
     },
     {
       "rank": 2,
       "name": "morluto/rea",
-      "velocity": 2091.8
+      "velocity": 2088.0
     },
     {
       "rank": 3,
-      "name": "Gathin23/cleanyourtv",
-      "velocity": 1333.0
+      "name": "Ebony-Vinyl/dsh-our-free-model",
+      "velocity": 1319.4
     },
     {
       "rank": 4,
-      "name": "Ebony-Vinyl/dsh-our-free-model",
-      "velocity": 1328.5
+      "name": "Gathin23/cleanyourtv",
+      "velocity": 1308.1
     },
     {
       "rank": 5,
       "name": "storytold/photocraft",
-      "velocity": 1292.0
+      "velocity": 1274.9
     }
   ]
 }
