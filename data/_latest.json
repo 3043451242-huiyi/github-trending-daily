@@ -1,9 +1,9 @@
 {
   "date": "2026-12-14",
-  "generated": "2026-12-14 09:11",
+  "generated": "2026-12-14 09:41",
   "top50_count": 50,
   "top50_avg_velocity": 680.2,
-  "top50_total_stars": 6186077,
+  "top50_total_stars": 6186587,
   "hw10_count": 20,
   "altium_entries": 36,
   "motor_entries": 20,
@@ -17,12 +17,12 @@
     {
       "rank": 2,
       "name": "deepseek-ai/deepseek-harness",
-      "velocity": 2394.1
+      "velocity": 2394.3
     },
     {
       "rank": 3,
       "name": "morluto/rea",
-      "velocity": 2042.8
+      "velocity": 2042.9
     },
     {
       "rank": 4,
