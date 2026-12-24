@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-23",
-  "generated": "2026-12-23 09:44",
+  "date": "2026-12-24",
+  "generated": "2026-12-24 09:39",
   "top50_count": 50,
-  "top50_avg_velocity": 627.5,
-  "top50_total_stars": 6335131,
+  "top50_avg_velocity": 625.4,
+  "top50_total_stars": 6349996,
   "hw10_count": 20,
   "altium_entries": 36,
   "motor_entries": 20,
@@ -12,27 +12,27 @@
     {
       "rank": 1,
       "name": "stablyai/orca",
-      "velocity": 2788.3
+      "velocity": 2791.6
     },
     {
       "rank": 2,
       "name": "deepseek-ai/deepseek-harness",
-      "velocity": 2264.0
+      "velocity": 2250.5
     },
     {
       "rank": 3,
       "name": "morluto/rea",
-      "velocity": 2007.6
+      "velocity": 2003.8
     },
     {
       "rank": 4,
       "name": "DietrichGebert/ponytail",
-      "velocity": 1125.6
+      "velocity": 1122.3
     },
     {
       "rank": 5,
       "name": "Ebony-Vinyl/dsh-our-free-model",
-      "velocity": 1121.5
+      "velocity": 1112.9
     }
   ]
 }
