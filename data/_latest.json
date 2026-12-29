@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-28",
-  "generated": "2026-12-28 09:42",
+  "date": "2026-12-29",
+  "generated": "2026-12-29 09:37",
   "top50_count": 50,
-  "top50_avg_velocity": 638.3,
-  "top50_total_stars": 6405849,
+  "top50_avg_velocity": 636.3,
+  "top50_total_stars": 6423213,
   "hw10_count": 20,
   "altium_entries": 36,
   "motor_entries": 20,
@@ -12,27 +12,27 @@
     {
       "rank": 1,
       "name": "stablyai/orca",
-      "velocity": 2682.6
+      "velocity": 2637.7
     },
     {
       "rank": 2,
-      "name": "deepseek-ai/deepseek-harness",
-      "velocity": 2198.6
+      "name": "Panniantong/Agent-Reach",
+      "velocity": 2232.0
     },
     {
       "rank": 3,
-      "name": "morluto/rea",
-      "velocity": 1987.5
+      "name": "deepseek-ai/deepseek-harness",
+      "velocity": 2186.6
     },
     {
       "rank": 4,
-      "name": "Panniantong/Agent-Reach",
-      "velocity": 1913.0
+      "name": "morluto/rea",
+      "velocity": 1985.1
     },
     {
       "rank": 5,
       "name": "DietrichGebert/ponytail",
-      "velocity": 1108.5
+      "velocity": 1106.1
     }
   ]
 }
